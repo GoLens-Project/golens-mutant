@@ -1,4 +1,21 @@
 # golens-mutant
+> [!WARNING]
+> **This project has moved.** golens-mutant was renamed **anvil** and now lives at [daedalus-garage/anvil](https://github.com/daedalus-garage/anvil) (cutover 2026-12-21). This repository is kept for historical reference; new issues, PRs, and releases belong to the new repo. Everything created before the cutover — run reports, resume records, sandbox caches, SQLite databases — uses the old names in the table below; everything after uses the new ones.
+>
+> Install the current binary from the new module path:
+>
+> ```sh
+> go install github.com/daedalus-garage/anvil/cmd/anvil@latest
+> ```
+>
+> | Old name | New name |
+> | --- | --- |
+> | `github.com/GoLens-Project/golens-mutant` (module and repo) | `github.com/daedalus-garage/anvil` |
+> | `mutant` (the CLI binary) | `anvil` |
+> | `~/.config/golens-mutant/mutant.db` (default SQLite path) | `~/.config/anvil/anvil.db` |
+>
+> Current usage docs: [the new README](https://github.com/daedalus-garage/anvil#readme).
+
 
 [![ci](https://github.com/GoLens-Project/golens-mutant/actions/workflows/ci.yml/badge.svg)](https://github.com/GoLens-Project/golens-mutant/actions/workflows/ci.yml)
 [![coverage](https://raw.githubusercontent.com/GoLens-Project/golens-mutant/coverage/coverage.svg)](https://github.com/GoLens-Project/golens-mutant/actions/workflows/ci.yml)
